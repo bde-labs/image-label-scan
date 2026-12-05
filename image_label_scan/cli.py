@@ -33,5 +33,9 @@ def main(
     return code
 
 
+def main_cli():
+    return main(sys.argv[1:], sys.stdout, sys.stderr)
+
+
 if __name__ == "__main__":
     sys.exit(main(sys.argv[1:], sys.stdout, sys.stderr))
